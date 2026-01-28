@@ -1,0 +1,12 @@
+{
+  "name": "ELO - Circle",
+  "description": "A mobile-first vibrational, spiritual, and professional application for holistic therapists to manage clients, sessions, and generate beautiful session reports.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "storageBuckets": [
+    "profiles",
+    "certificates",
+    "reports"
+  ]
+}
